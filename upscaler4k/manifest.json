@@ -1,10 +1,10 @@
 {
   "components": {
     "app": {
-      "version": "1.0.44",
+      "version": "1.0.45",
       "minShell": "1.0.3",
-      "url": "app-1.0.44.zip",
-      "sha256": "863c48d486f55cb7af27be3ae582a396de3763d5f8bd94b0e6e27f76737a032a",
+      "url": "app-1.0.45.zip",
+      "sha256": "4cb08556bb955925b73a88a87fcbd88b9eca3bc87ee9d1e822de409457737b94",
       "notes": ""
     }
   }
